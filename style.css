@@ -1,0 +1,177 @@
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+    background-color: black;
+}
+
+.background {
+    position: fixed;
+    z-index: -10; /* stays behind everything */
+    width: 100%;
+    height: 100%;
+}
+
+.container {
+    width: 100%;
+    height: 100%;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+}
+
+.sun {
+    width: 32rem;
+    height: 32rem;
+    background-color: rgb(238, 171, 64);
+    border-radius: 100%;
+    position: absolute;
+    animation: sunglow 3s infinite alternate;
+    animation-timing-function: linear;
+    box-shadow: 0 0 yellow;
+}
+
+@keyframes sunglow {
+    0% {
+        box-shadow: 0 0 100px 15px yellow;
+    }
+}
+
+
+.planet2 {
+    width: 75px;
+    height: 75px;
+    background: radial-gradient(#ccb89b, #964b41, #814848, #812c2c);
+    border-radius: 100px;
+    position: absolute;
+    animation: orbit 5s infinite;
+    animation-timing-function: linear;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@keyframes orbit {
+    from {
+        transform: rotateY(0) translate(300px, -90px) rotate(0);
+        z-index: 1;
+    }
+    to {
+        transform: rotateY(360deg) translate(300px, -90px) rotateY(-360deg);
+        z-index: -2;
+    }
+}
+
+.moon2 {
+    width: 25px;
+    height: 25px;
+    background: radial-gradient(#a8a8a8, #6c6c6c, #2f2f2f, #606060);;
+    border-radius: 100%;
+    position: absolute; 
+    animation: moonOrbit 5s linear infinite;
+}
+
+@keyframes moonOrbit {
+   from {
+        transform: rotate(0deg) translateX(80px);
+    }
+    to {
+        transform: rotate(360deg) translateX(80px);
+    }
+}
+
+.macPlanet {
+    width: 80px;
+    height: 80px;
+    background: radial-gradient(#fb8cd3, #f593e5, #f6e6a0, #e4ce6d);
+    border-radius: 50px;
+    position: absolute;
+    animation: macOrbit 10s infinite;
+    animation-timing-function: linear;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@keyframes macOrbit{
+    from {
+        transform: rotateY(0) translate(300px, -50px) rotate(0);
+        z-index: 1;
+    }
+    to {
+        transform: rotateY(360deg) translate(300px, -50px) rotateY(-360deg);
+        z-index: -2;
+    }
+
+}
+
+.planet{
+    width: 75px;
+    height: 75px;
+    background: radial-gradient(#f7e7b4, #d4b073, #b4956a);
+    border-radius: 50%;
+    position: absolute;
+    animation: orbit 15s infinite;
+    animation-timing-function: linear;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@keyframes orbit {
+    from {
+        transform: rotateY(0) translate(300px) rotate(0);
+        z-index: 1;
+    }
+    to {
+        transform: rotateY(360deg) translate(300px) rotateY(-360deg);
+        z-index: -2;
+    }
+}
+
+.planet .ring {
+    width: 140px;
+    height: 30px;
+    background: linear-gradient(#d8c9b5, transparent, #d8c9b5);
+    border-radius: 50%;
+    position: absolute;
+    transform: rotate(-25deg);
+    z-index:-1;
+}
+
+@keyframes ringOrbit {
+    from {
+        transform: rotateY(0deg) translate(300px) rotate(0deg);
+        z-index: 1;
+    }
+    to {
+        transform: rotate(360deg) translate(300px) rotateY(-360deg);
+        z-index: -2;
+    }
+}
+
+.planet3 {
+    width: 65px;
+    height: 65px;
+    background: radial-gradient(#8d35c7, #318bda, #9bdff4); 
+    border-radius: 100px;
+    position: absolute;
+    animation: orbit 8s infinite;
+    animation-timing-function: linear;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@keyframes orbit {
+    from {
+        transform: rotateY(0) translate(300px) rotate(0);
+        z-index: 1;
+    }
+    to {
+        transform: rotateY(360deg) translate(300px) rotateY(-360deg);
+        z-index: -2;
+    }
+}
